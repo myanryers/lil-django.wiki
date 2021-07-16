@@ -6,7 +6,13 @@
 * `urls.py` - routes web requests based on the url
 
 ### App Files
-
+* `apps.py` - settings specific to this app (not usually editted)
+* `models.py` - provides data layer used for db schema and queries
+* `admin.py` - admin interface 
+* `urls.py` - url routing specific to this app
+* `views.py` - logic and control flow for requests and http responses
+* `tests.py` - unit tests
+* `migrations/` - files used to migrate db as we create/edit db schema
 
 ## Django Apps
 * A component in a Django project
