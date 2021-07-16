@@ -1,2 +1,2 @@
-## Create a new project
+### Create a new project
 `django-admin startproject <project-name>`
