@@ -23,3 +23,5 @@
   * Forum
   * Wiki
 
+## MVC Architecture
+### Model-View-Controller
