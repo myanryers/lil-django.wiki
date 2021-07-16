@@ -6,3 +6,4 @@
 
 ### Create a new app
 `python3 manage.py startapp <app-name>`
+Must add `<app-name>` to the `INSTALL_APPS` list in `<project>/<project>/settings.py` 
