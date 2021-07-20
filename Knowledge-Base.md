@@ -24,3 +24,16 @@
   * Wiki
 
 ## MVC Architecture - Model-View-Controller
+* Django uses slightly different names. 4 pieces to understand:
+  * URL patterns
+    * Decides which view to return
+  * Views
+    * The logic/control flow portion
+    * Takes http argument and returns http response
+    * Callables
+  * Models
+    * Data models
+    * Classes
+  * Templates
+    * Presentation layer
+    * Separate file: HTML + Jinja2 syntax
